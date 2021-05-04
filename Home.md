@@ -5,6 +5,15 @@ It's a fun app Many times we are curious about what atmosphere suits best with t
 
 Fun App: [https://exsaas-312423.appspot.com/](https://exsaas-312423.appspot.com/)
 
+## Group : 
+Group 3
+## Members:
+Aravind vytla,Ramya Anupoju,Omkar Mandava,Manish Kakarla
+## Course:
+CS651 | Web systems
+## Status :
+ Our application is working with no bugs
+
 ### Table of contents:
 1. Description
 2. Demonstration of Application working
