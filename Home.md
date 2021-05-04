@@ -3,7 +3,7 @@ Welcome to the ExerciseFB wiki!
 
 It's a fun app Many times we are curious about what atmosphere suits best with the existing picture, with this Application we can suggest the atmospheric picture with respect to the user uploaded photos or photos from Facebook. The uploaded photo is stored in google cloud storage and then by using the Cloud Vision API we can Detect image properties.
 
- Atmosphere suggestor: [https://exsaas-312423.appspot.com/](https://exsaas-312423.appspot.com/)
+Fun App: [https://exsaas-312423.appspot.com/](https://exsaas-312423.appspot.com/)
 
 ### Table of contents:
 1. Description
