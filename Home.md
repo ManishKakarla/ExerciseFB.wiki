@@ -1,7 +1,7 @@
 Welcome to the ExerciseFB wiki!
 
 
-In this project, we created a Fun app that generates a related atmosphere image  for the given picture. This can be achieved by either selecting the picture from a local machine or retrieve an image from the Facebook account of the user using "GraphAPI Tool" and the selected picture will send to Google cloud vision API, Based on the object, facial expressions, text detected in the image by API, it will generate labels. Using those labels this app suggests movie names for the images. Also, this app provides a feature to share the images along with provided Hashtags on Facebook
+It's a fun app Many times we are curious about what atmosphere suits best with the existing picture, with this Application we can suggest the atmospheric picture with respect to the user uploaded photos or photos from Facebook. The uploaded photo is stored in google cloud storage and then by using the Cloud Vision API we can Detect image properties.
 
  Atmosphere suggestor: [https://exsaas-312423.appspot.com/](https://exsaas-312423.appspot.com/)
 
