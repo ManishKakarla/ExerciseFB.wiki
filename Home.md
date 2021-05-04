@@ -20,6 +20,8 @@ In this project, we created a Fun app that generates a related atmosphere image 
 ## 1.2 Project Proposal:
 [Project Proposal](https://github.com/manishkakarla/FbVision/wiki/Proposal)
 ## 1.3 GitHub Commit History
+![image](https://user-images.githubusercontent.com/43845694/116979409-d33de000-ac79-11eb-8fdf-5cc457361649.png)
+![image](https://user-images.githubusercontent.com/43845694/116979619-139d5e00-ac7a-11eb-83f5-dc113b0882d2.png)
 
 
 ## 1.4 java Class:-
