@@ -47,46 +47,46 @@ In this project, we created a Fun app that generates a related atmosphere image 
 # 2. Demonstration of Application working:
 ## 2.1 Home Page of the Application:
 
-![](https://github.com/manishkakarla/ExerciseFB/images/Screenshot 2021-05-03 203623.png)
+![](https://github.com/manishkakarla/ExerciseFB/blob/master/images/Screenshot%202021-05-03%20203623.png)
 ## 2.2 Choose an Image from Facebook:
 ``2.2.1 Click on "Choose from Facebook" and then the user can log in to their Facebook account``
-![](https://github.com/manishkakarla/ExerciseFB/images/Screenshot 2021-05-03 204925.png)
+![](https://github.com/manishkakarla/ExerciseFB/blob/master/images/Screenshot%202021-05-03%20203925.png)
 
 ``2.2.2 After log in to Facebook, User can see their name "Continue as 'Your Username'" ``
-![](https://github.com/manishkakarla/ExerciseFB/images/Screenshot 2021-05-03 203925.png)
+![](https://github.com/manishkakarla/ExerciseFB/blob/master/images/Screenshot%202021-05-03%20203925.png)
 ``2.2.3 Click on the "Continue as 'Your Username'" button, it will redirect to the next page. In that page, 
 user can see all the images what they are having in their account. Also, the user can choose an image to 
 generate hashtags by clicking on the image. Also, the user currently has 3 images, another image can be added 
 to the user's timeline. The same will be displayed on the "Hashtag generator" Application when I click 
 "countinue as 'user name'"``
-![](https://github.com/manishkakarla/ExerciseFB/images/Screenshot 2021-05-03 205239.png)
+![](https://github.com/manishkakarla/ExerciseFB/blob/master/images/Screenshot%202021-05-03%20205239.png)
 ``2.2.4 User can select any photo for processing the labels ``
-![](https://github.com/manishkakarla/ExerciseFB/images/Screenshot (285).png)
+![](https://github.com/manishkakarla/ExerciseFB/blob/master/images/Screenshot%20(285).png)
 ``2.2.5 After choosing the image when the user clicks the "Generate" button, the image will be sent to 
 Google Cloud vision API to generate Labels along with scores. Whichever labels return a score of more than 
 75% will be sent to Google Datastore along with ImageID and ImageUrl.``
-![](https://github.com/manishkakarla/ExerciseFB/images/gcdse)
-![](https://github.com/manishkakarla/ExerciseFB/images/gcdsep)
+![](https://github.com/manishkakarla/ExerciseFB/blob/master/images/gcdse)
+![](https://github.com/manishkakarla/ExerciseFB/blob/master/images/gcdsep)
 ``2.2.7 Retrieve the same information from the datastore and display it on the browser. Here, the user can 
 Share the image on Facebook with the generated hashtags by clicking "Share on Facebook" and the same image can 
 be seen on User's Timeline``
-![](https://github.com/manishkakarla/ExerciseFB/images/Screenshot 2021-05-03 211220.png)
+![](https://github.com/manishkakarla/ExerciseFB/blob/master/images/Screenshot%202021-05-03%20211220.png)
 ## 2.3 Upload an Image from Desktop:
 
 2.3.1 Here, Users can choose either from Desktop or from Facebook. In this example, I chose an image 
 "images" from desktop
-![](https://github.com/manishkakarla/ExerciseFB/images/Screenshot 2021-05-03 211854.png)
-![](https://github.com/manishkakarla/ExerciseFB/images/Screenshot 2021-05-03 211749.png)
+![](https://github.com/manishkakarla/ExerciseFB/blob/master/images/Screenshot%202021-05-03%20211854.png)
+![](https://github.com/manishkakarla/ExerciseFB/blob/master/images/Screenshot%202021-05-03%20211749.png)
 2.3.2 Google Cloud vision API process the image and generates labels, and labels that have got more than 
 75% will be sent to Google Datastore with a prefix '#' along with image_id and image_url
-![](https://github.com/manishkakarla/ExerciseFB/images/gcdse)
-![](https://github.com/manishkakarla/ExerciseFB/images/gcdsep)
+![](https://github.com/manishkakarla/ExerciseFB/blob/master/images/gcdse)
+![](https://github.com/manishkakarla/ExerciseFB/blob/master/images/gcdsep)
 ### 3. GAE issues and GAE Datastore:
 ## Part 1: Any special issues or modifications made
 
 We only had one issue, which was uploading the returned API objects for the Dominant Colors. To alleviate this issue, we constructed the the returned API data as a formatted Json string and stored it as a string. Then we retrieve back from the data store we parsed it so we can use it to construct the API call.
 Here are the snapshots of all the entities in the GAE dashboard and datastore:
-![](https://github.com/manishkakarla/ExerciseFB/images/Screenshot 2021-05-03 215117.png)
+![](https://github.com/manishkakarla/ExerciseFB/blob/master/images/Screenshot%202021-05-03%20215117.png)
 ## Part 2: Discussion on what data is stored and retrieved using GAE datastore
 Properties:
 Name/ID-this is the Key that datastore creates to identify each entities.
@@ -96,7 +96,7 @@ image_url - this is a URL of the image source.
 user_id - this is the facebook id of who owns this photo.
 # 3.1 Google App Engine:
 Screenshot showing app usage on the google app engine:
-![](https://github.com/manishkakarla/ExerciseFB/images/Screenshot 2021-05-03 215618.png)
+![](https://github.com/manishkakarla/ExerciseFB/blob/master/images/Screenshot%202021-05-03%20215618.png)
 # 4.Java Code Documentation
 URL for the index page of the javadoc
 http://csweb01.csueastbay.edu/~dr3929/Javadoc/index.html
