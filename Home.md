@@ -68,6 +68,7 @@ Google Cloud vision API to generate Dominant colors along with scores. Whichever
 75% will be sent to Google Datastore along with ImageID and ImageUrl.``
 ![](https://github.com/manishkakarla/ExerciseFB/blob/master/images/gcdse)
 ![](https://github.com/manishkakarla/ExerciseFB/blob/master/images/gcdsep)``
+
 ``2.2.7 Retrieve the same information from the datastore and display it on the browser. ``
 ![](https://github.com/manishkakarla/ExerciseFB/blob/master/images/Screenshot%202021-05-03%20211220.png)
 ## 2.3 Upload an Image from Desktop:
