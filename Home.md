@@ -100,7 +100,7 @@ Screenshot showing app usage on the google app engine:
 ![](https://github.com/manishkakarla/ExerciseFB/blob/master/images/Screenshot%202021-05-03%20215618.png)
 # 4.Java Code Documentation
 URL for the index page of the javadoc
-http://csweb01.csueastbay.edu/~dr3929/Javadoc/index.html
+http://csweb01.csueastbay.edu/~dr3929/doc/index.html
 # 5.Code:
 [Github Code repository path:](https://github.com/manishkakarla/ExerciseFB)
 # 6.Youtube:
